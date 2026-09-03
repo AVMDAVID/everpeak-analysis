@@ -1,34 +1,29 @@
-# EverPeak Retail Analysis – Sprint 6
+# ConecctaTel Analysis – Sprint 7
 
-Este repositorio contiene el análisis realizado durante el Sprint 6 del caso EverPeak–SilverBasket.
-
-El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores faltantes, sentinels, outliers y problemas de calidad diseñados para simular datos reales del retail. :contentReference[oaicite:2]{index=2}
-
-## 📂 Contenido del repositorio
-
-- `notebooks/everpeak_analysis.ipynb`
-  → Notebook principal con limpieza, EDA, distribuciones, outliers y conclusiones.
-
-## ▶ Cómo abrir el notebook en Google Colab
-
-Haz clic en el siguiente botón:
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_DEL_NOTEBOOK_EN_GITHUB)
-
-O:
-
-1. Abre el archivo `.ipynb` en GitHub
-2. Haz clic en **Open in Colab**
-
-## 📘 Cómo reproducir el análisis
-
-1. Abre `notebooks/everpeak_analysis.ipynb`
-2. Ejecuta las celdas en orden
-3. El notebook carga automáticamente el dataset desde `/data/` o desde un enlace público (según corresponda)
-
-## 🧠 Objetivo del análisis
+## Objetivo del análisis
 
 - Identificar problemas de calidad de datos
-- Construir un pipeline de limpieza reproducible
+- Limpiar y ordenar los datos.
 - Analizar comportamientos, distribuciones y outliers
-- Generar insights para el equipo de Estrategia e Integración de EverPeak# everpeak-analysis
+- Generar gráficos y segmentación de datos
+- Generar insights para la empresa
+
+## Datasets Utilizados
+
+- Se utilizaron los datasets: "/users_latam.csv" y "/usage.csv"
+- De estos, se obtuvo la información del id de los usuarios, su edad y el uso de sus planes
+
+## Etapas de analisis
+
+- Primero se revisó la estructura de los dtdset
+- Después se procedió a la limpieza, detectando valores nulos, sentinels y normalizando formatos como las fechas
+- Se imputó, capó e ignoró segun lo necesario para cada dato
+- Se creó una nueva tabla con las columnas necesarias y algunas nuevas para usar solo lo necesario para el anñalisis
+- Se graficaron los datos con boxplot y el método IQR para detectar outliers 
+- Se hizo segmentación y graficación
+- Se documentaron los hallazgos y se anotaron los insights correspondientes
+
+  ## Como ejecutar notebook
+
+  Link de google colab a una copia como comentarista
+  https://colab.research.google.com/drive/1GBJZXz8i3aJPzXrvmV5CxR3d3d87HdKS?usp=sharing
